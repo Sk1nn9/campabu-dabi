@@ -465,12 +465,13 @@ body.menu-is-open {
     color: var(--dark-green);
 }
 
-.prev__body {
-    display: grid;
-    grid-template-columns: 40px auto;
-    column-gap: 20px;
-    row-gap: 20px;
-    justify-content: start;
+.prev__body p, a {
+    text-decoration: none;
+    font-size: clamp(15px, 2vw, 20px);
+    font-family: "Inter";
+    font-weight: 300;
+    line-height: 120%;
+    color: var(--dark-green);
 }
 
 .prev__body img {
