@@ -473,7 +473,6 @@ body.menu-is-open {
     justify-content: start;
 }
 
-
 .prev__body img {
     justify-self: center;
 }
@@ -486,6 +485,7 @@ body.menu-is-open {
     line-height: 120%;
     color: var(--dark-green);
 }
+
 
 .prev__buttons {
     display: flex;
